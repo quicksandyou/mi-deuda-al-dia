@@ -248,6 +248,7 @@ fun App() {
     }
 }
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable private fun AddMovementDialog(onDismiss: ()->Unit, onSave: (String,String,String,Long,Boolean)->Unit) {
     val ctx = LocalContext.current
     var date by remember { mutableStateOf(LocalDate.now().toString()) }
